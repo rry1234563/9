@@ -1,0 +1,39 @@
+# 依赖
+node_modules/
+
+# 数据（Render 临时文件系统，重启会丢失）
+data/*.json
+!data/.gitkeep
+
+# Taro 小程序构建产物
+taro-app/dist/
+taro-app/.taro/
+taro-app/.swc/
+taro-app/node_modules/
+taro-app/.pai/
+taro-app/images/
+taro-app/package-lock.json
+taro-app/types/
+taro-app/project.config.json
+taro-app/project.tt.json
+taro-app/tsconfig.json
+taro-app/babel.config.js
+taro-app/gen-gif-base64.cjs
+taro-app/src/assets/gifs/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# 日志
+*.log
+.pai/
+
+# 测试文件
+test-ai.js
+test-baidu.js
+测试百度文心一言.md
